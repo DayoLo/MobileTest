@@ -1,0 +1,5 @@
+/build
+
+gradle.properties
+/release/output.json
+/release/output-metadata.json

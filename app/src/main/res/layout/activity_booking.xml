@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@color/white">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Title"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#EFEFEF">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tv_title_ship_reference"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ship_reference"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_ship_reference"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/tv_title_ship_reference"
+                android:layout_marginStart="14dp"
+                android:layout_toEndOf="@id/tv_title_ship_reference"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                tools:text="ABCDEF" />
+
+            <TextView
+                android:id="@+id/tv_title_can_checking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv_title_ship_reference"
+                android:layout_marginTop="14dp"
+                android:text="@string/can_checking"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_can_checking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/tv_title_can_checking"
+                android:layout_marginStart="14dp"
+                android:layout_toEndOf="@id/tv_title_can_checking"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                tools:text="No" />
+
+            <TextView
+                android:id="@+id/tv_title_expiry_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv_title_can_checking"
+                android:layout_marginTop="14dp"
+                android:text="@string/expiry_time"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_expiry_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/tv_title_expiry_time"
+                android:layout_marginStart="14dp"
+                android:layout_toEndOf="@id/tv_title_expiry_time"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                tools:text="2025-11-17 12:30" />
+
+            <TextView
+                android:id="@+id/tv_title_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv_title_expiry_time"
+                android:layout_marginTop="14dp"
+                android:text="@string/duration"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@id/tv_title_duration"
+                android:layout_marginStart="14dp"
+                android:layout_toEndOf="@id/tv_title_duration"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                tools:text="2h" />
+
+            <TextView
+                android:id="@+id/tv_title_segments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv_title_duration"
+                android:layout_marginTop="14dp"
+                android:text="@string/segments"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_segments"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/tv_title_segments"
+                android:layout_marginTop="14dp"
+                tools:itemCount="2"
+                tools:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_segments" />
+
+        </RelativeLayout>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+</LinearLayout>
